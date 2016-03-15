@@ -1,14 +1,10 @@
 10 Wireframing and Prototyping Tools for 2013
 
-John Conor  •  Resources  •  April 1, 2013  •  28 Comments
-:
-Solidify
 
-Solidify
 
 Another product of ZURB, Solidify allows the user to make clickable prototypes from mock-up, wireframe, or sketches. Through it, interface screens can be prototyped quickly. Moreover, these prototypes can be easily tested if they work on tablets, computers, or phones. Without much time investment, they can also be shared with testers to see if the directed flows are understandable enough and the feedbacks can be received anytime.
 
-PowerMockup
+
 
 PowerMockup
 
@@ -16,25 +12,25 @@ Another tool to watch for by designers is the PowerMockup which provides templat
 
 Antetype
 
-Antetype
+
 
 Antetype is perfect for those who have big and continuous projects because it allows developers to build their own set of widgets. Its widget library has a wide range collection of widgets that can be easily used in prototyping. Moreover, each widget has a number of customization and default states that can be edited individually or simultaneously. Therefore, the user does not have to use different copies when he has to edit states. Antetype is surely advantageous since its widgets can adapt to the needs of every project.
 
 UXPin
 
-UXPin
+
 
 UxPin is perfect for those who are not that skilled in UX designing. The experienced UX designers of UXPin offer a full help by providing a complete tool kit of useful design elements and patterns. Everything that a user needs to come up with the best designs for their project can be found in UXPin. They got the needed templates for uploading UX and project files, such as Project Canvas, Project Kick Off, Business Model Canvas, Personas, and many more. Also, users do not have to be emailing their files back and forth because here, everything can be worked on altogether. It is UXPin’s goal to help project managers develop responsive wireframes and prototypes for any kind of resolution and device.
 
 QuirkTools
 
-QuirkTools
+
 
 QuirkTools has made website building simpler and easier. They build web applications that can help their users build their own. An example of their works is Wires, which is an app that can help create wireframes on tablet, mobile phone, or desktop. QuirkTools apps allow developers to collaborate with their colleagues and clients too. Their tools are all polished and proven effective in creating the perfect designs for apps and webs.
 
 Wireframe.cc
 
-Wireframe.cc
+Wireframe
 
 Creating wireframes has been made easier with this very minimal tool, the Wireframe.cc. What makes it advisable to use is that it does not have a canvas cluttered with numerous icons and toolbars, unlike other tools. They believe that this can help users focus on sketching their ideas. They keep wireframes simple by offering limited options of colour palette and stencils. Moreover, they also have two templates to choose from: a mobile phone and a browser window. The first version has landscape and vertical orientations, while the latter comes in the portrait and horizontal styles. With Wireframes.cc, users can be able to produce clear outputs.
 
